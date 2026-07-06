@@ -1,0 +1,143 @@
+# ============================================
+# Dependencies
+# ============================================
+node_modules/
+jspm_packages/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.log
+.yarn/install-state.gz
+
+# ============================================
+# Build output
+# ============================================
+dist/
+dist-ssr/
+build/
+out/
+*.local
+
+# ============================================
+# Vite
+# ============================================
+.vite/
+vite.config.ts.timestamp-*
+vite.config.js.timestamp-*
+
+# ============================================
+# Power Platform — environment-specific config
+# DO NOT COMMIT: these are tied to your tenant/environment
+# ============================================
+.power/
+power.config.json
+.pac/
+pac.config.json
+
+# ============================================
+# Environment variables & secrets
+# ============================================
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# ============================================
+# Logs
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================
+# Lockfiles — KEEP ONLY ONE (matches your package manager)
+# Currently configured for npm (keeps package-lock.json)
+# If you use yarn/pnpm/bun instead, swap which line is commented
+# ============================================
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+# package-lock.json   <-- uncomment this and remove the line above if using yarn/pnpm/bun
+
+# ============================================
+# Editor / IDE
+# ============================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+
+# ============================================
+# OS junk
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ============================================
+# Test / coverage output
+# ============================================
+coverage/
+.nyc_output/
+*.lcov
+.jest/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ============================================
+# TypeScript
+# ============================================
+*.tsbuildinfo
+.tscache/
+
+# ============================================
+# Cache directories
+# ============================================
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.npm/
+.node_repl_history
+
+# ============================================
+# Optional: generated Dataverse schema
+# Uncomment ONLY if your team prefers each dev to regenerate locally.
+# Leave commented if you want to commit the generated types so others
+# don't need matching tables to get IntelliSense.
+# ============================================
+# src/generated/
+
+# ============================================
+# Local archives / packaging artifacts
+# ============================================
+*.zip
+*.tar.gz
+*.tgz
